@@ -8,10 +8,13 @@
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="icon" href="favicon.png">
 <meta name="robots" content="noindex">
-<meta http-equiv="refresh" content="0;url=https://claude.ai/artifact/HtxaSMscRZQeUxexM4xdAP">
 <style>body{margin:0;min-height:100vh;display:grid;place-items:center;background:#eef1f3;font:16px/1.4 -apple-system,system-ui,sans-serif;color:#17202b}a{color:#1d4f86}</style>
 </head>
-<body><p><a href="https://claude.ai/artifact/HtxaSMscRZQeUxexM4xdAP">OT öffnen</a></p>
-<script>location.replace("https://claude.ai/artifact/HtxaSMscRZQeUxexM4xdAP")</script>
+<body><p id="t" style="text-align:center;padding:24px"><a href="https://claude.ai/artifact/HtxaSMscRZQeUxexM4xdAP">OT öffnen</a></p>
+<script>
+var U="https://claude.ai/artifact/HtxaSMscRZQeUxexM4xdAP";
+if(location.hash==="#add"){history.replaceState(null,"",location.pathname);document.getElementById("t").innerHTML='<img src="'+document.querySelector('link[rel=apple-touch-icon]').getAttribute('href')+'" width="96" height="96" style="border-radius:22px"><br><br>Jetzt unten auf <b>Teilen</b> tippen,<br>dann <b>„Zum Home-Bildschirm“</b>.<br>„Als Web-App öffnen“ ausschalten.<br><br><a href="'+U+'">'+document.title+' öffnen</a>'}
+else location.replace(U);
+</script>
 </body>
 </html>
